@@ -1,24 +1,26 @@
-import mongoose from "mongoose"; //libreria para conectar con mongo DB//
-import dotenv from "dotenv"; //libreria para llamar el archivo .env//
-import express from "express"; //libreria para crear servidores//
-import cors from "cors"; //libreria para dar seguridad en el server//
-import { test } from "./Backend/Controllers/alumnos.controllers.js"; //importacion del controlador de alumnos//
+import mongoose from "mongoose";
+import dotenv from "dotenv";
+import express from "express";
+import cors from "cors";
+import { test } from "./Backend/Controllers/alumnos.controllers.js";
+import { test2 } from "./Backend/Controllers/empleados.controllers.js";
+import { test3 } from "./Backend/Controllers/papeleria.controllers.js";
+import { test4 } from "./Backend/Controllers/metropolitana.controllers.js";
 
-dotenv.config(); //configuracion para usar el archivo .env//
-mongoose.connect(process.env.url_bd) //conexion a la base de datos//
-.then(() => console.log("Funciono la base de datos")
-)
+dotenv.config();
+mongoose.connect(process.env.url_bd)
+.then(() => {
+
+    console.log("Funciono la base de datos");
+
+    test();
+    test2();
+    test3();
+    test4();
+
+})
 .catch((error) => console.log("No jalo esta madre"));
-
-const app = express(); //creacion del servido local//
+const app = express();
 app.use(cors());
-
-app.listen(4000, () => console.log("Funciona el servidor"))
-
-test();
-
-
-
-
-
-
+app.listen(4000, () => console.log("Funciona el servidor"));
+//Le movi pq por alguna razon mongodb terminada antes de tiempo y no me guardaba los empleados y mas
