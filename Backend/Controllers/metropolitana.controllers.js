@@ -14,6 +14,11 @@ export const test4 = async () => {
                 Materia: "Ingles"
             },
             {
+                Alumno: "Pepe",
+                Calificacion: -10,
+                Materia: "EN TODAS"
+            },
+            {
                 Alumno: "Carlos",
                 Calificacion: 0,
                 Materia: "Español"
