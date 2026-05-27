@@ -1,4 +1,4 @@
-import { TablaAlumnos } from "../Models/alumnos.models.js";
+import { TablaAlumnos } from "../Models/alumnos.model.js";
 
 TablaAlumnos.create({
     Nombre: "Panfilo",

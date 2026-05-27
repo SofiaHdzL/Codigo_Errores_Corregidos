@@ -1,4 +1,4 @@
-import { TablaPapeleria } from "../Models/papeleria.models.js";
+import { TablaPapeleria } from "../Models/papeleria.model.js";
 export const test3 = async () => {
     console.log("Si se esta llamando al controlador");
     try {

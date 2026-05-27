@@ -1,4 +1,4 @@
-import { TablaEmpleados } from "../Models/empleados.models.js";
+import { TablaEmpleados } from "../Models/empleados.model.js";
 export const test2 = async () => { //permitir a mongodb terminar su trabajo antes de tiempo
     console.log("Si se esta llamando al controlador");
     try {
