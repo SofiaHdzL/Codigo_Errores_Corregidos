@@ -1,8 +1,8 @@
-import mongoose from "mongoose";
+import { Schema, model } from "mongoose";
 
-const esquema = new mongoose.Schema({
+const esquemaPapeleria = new Schema({
     Producto: String,
     Stock: Number,
     Precio: Number
-});
-export const TablaPapeleria = mongoose.model("PAPELERIA GANDHI", esquema);
+})
+export const TablaPapeleria = new model("PAPELERIA GANDHI", esquemaPapeleria);

@@ -1,8 +1,9 @@
-import mongoose from "mongoose";
+import { Schema, model } from "mongoose";
 
-const esquema = new mongoose.Schema({
+const esquemaMetropolitana = new Schema({
     Alumno: String,
     Calificacion: Number,
     Materia: String
-});
-export const TablaMetropolitana = mongoose.model("Metropolitana", esquema);
+})
+export const TablaMetropolitana = new model("Metropolitana", esquemaMetropolitana);
+

@@ -1,8 +1,9 @@
-import mongoose from "mongoose";
+import { Schema, model } from "mongoose";
 
-const esquema = new mongoose.Schema({
+
+const esquemaEmpleados = new Schema({
     NoEmpleado: Number,
     Nombre: String,
     Sueldo: Number
-});
-export const TablaEmpleados = mongoose.model("NISSAN", esquema);
+})
+export const TablaEmpleados = new model("NISSAN", esquemaEmpleados);

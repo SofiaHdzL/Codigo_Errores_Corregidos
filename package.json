@@ -1,21 +1,28 @@
 {
-  "name": "aplicacion_web",
+  "name": "base_de_datos_mongoose",
   "version": "1.0.0",
   "description": "",
   "main": "app.js",
-  "type": "module",
   "scripts": {
     "start": "node app.js",
     "test": "echo \"Error: no test specified\" && exit 1"
   },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/emanuelalex/base_de_datos_mongoose.git"
+  },
   "keywords": [],
   "author": "",
   "license": "ISC",
-  "types": "commonjs",
+  "type": "module",
+  "bugs": {
+    "url": "https://github.com/emanuelalex/base_de_datos_mongoose/issues"
+  },
+  "homepage": "https://github.com/emanuelalex/base_de_datos_mongoose#readme",
   "dependencies": {
     "cors": "^2.8.6",
     "dotenv": "^17.4.2",
     "express": "^5.2.1",
-    "mongoose": "^9.6.2"
+    "mongoose": "^9.6.3"
   }
 }

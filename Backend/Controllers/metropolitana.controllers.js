@@ -1,4 +1,4 @@
-import { TablaMetropolitana } from "../Models/metropolitana.model.js";
+import { TablaMetropolitana } from "../Models/metropolitana.models.js";
 export const test4 = async () => {
     console.log("Si se esta llamando al controlador");
     try {
